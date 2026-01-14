@@ -1,0 +1,54 @@
+/* MovieDetail.css */
+
+.movie-detail {
+  padding: 2rem;
+  max-width: 500px; /* Reduced overall width */
+  margin: 0 auto;
+  color: white;
+  background-color: #121212;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.movie-detail h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.movie-detail img {
+  width: 100%;
+  max-height: 200px; /* Further reduced poster height */
+  object-fit: contain; /* Show full poster without cropping */
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.movie-detail p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+.movie-detail strong {
+  color: #e50914;
+}
+
+@media (max-width: 640px) {
+  .movie-detail {
+    padding: 1rem;
+    max-width: 100%;
+  }
+
+  .movie-detail h2 {
+    font-size: 1.5rem;
+  }
+
+  .movie-detail img {
+    max-height: 150px; /* Smaller poster on mobile */
+  }
+
+  .movie-detail p {
+    font-size: 0.95rem;
+  }
+}
